@@ -22,12 +22,12 @@
 - **Query Passage:** > 1. executive summary
 - **Matched Passage:** > executive summary
 
-### Match 4: `AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx` (89.1%)
+### Match 4: `talking_cat_doc.docx` (89.1%)
 - **Location:** N/A
 - **Query Passage:** > postgresql
 - **Matched Passage:** > database postgresql
 
-### Match 5: `talking_cat_doc.docx` (89.1%)
+### Match 5: `AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx` (89.1%)
 - **Location:** N/A
 - **Query Passage:** > postgresql
 - **Matched Passage:** > database postgresql

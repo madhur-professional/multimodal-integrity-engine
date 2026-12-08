@@ -72,8 +72,8 @@
         },
         {
             "filename": "video1.mp4",
-            "ground_truth": "original",
-            "group": "video_1"
+            "ground_truth": "cross_modal_copy",
+            "group": "meeting_dialogue"
         },
         {
             "filename": "video2.mp4",
@@ -83,6 +83,11 @@
         {
             "filename": "video3.mp4",
             "ground_truth": "degraded"
+        },
+        {
+            "filename": "meeting_notes_cross_modal.pdf",
+            "ground_truth": "cross_modal_copy",
+            "group": "meeting_dialogue"
         }
     ],
     "note": "Ground truth manifest for sample_submissions."

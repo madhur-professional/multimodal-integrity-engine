@@ -2,7 +2,7 @@
 
 ## 1. Folder Summary
 
-- **Documents evaluated:** 17
+- **Documents evaluated:** 18
 - **Similarity threshold:** 0.70
 
 | Document | Risk | Peer % | External % | AI Prob % |
@@ -19,9 +19,10 @@
 | Copy of Proposal for AI Restaurant & Café Assistant (MVP).pdf | HIGH | 100.0 | 0.0 | 35.0 |
 | Customer Interaction Flow-2026-08-25-074813 copy.pdf | HIGH | 100.0 | 0.0 | 35.0 |
 | Customer Interaction Flow-2026-08-25-074813.pdf | HIGH | 100.0 | 0.0 | 35.0 |
+| meeting_notes_cross_modal.pdf | HIGH | 73.2 | 0.0 | 0.0 |
 | talking_cat_doc.docx | HIGH | 100.0 | 0.0 | 55.0 |
 | urban_transit_original.docx | MEDIUM | 0.0 | 0.0 | 45.0 |
-| video1.mp4 | LOW | 0.0 | 0.0 | 0.0 |
+| video1.mp4 | LOW | 7.3 | 0.0 | 0.0 |
 | video2.mp4 | LOW | 0.0 | 0.0 | 0.0 |
 | video3.mp4 | UNASSESSABLE | 0.0 | 0.0 | 0.0 |
 
@@ -29,17 +30,17 @@
 
 | | Predicted related | Predicted unrelated |
 |---|---:|---:|
-| Actually related | TP = 9 | FN = 1 |
-| Actually unrelated | FP = 5 | TN = 105 |
+| Actually related | TP = 10 | FN = 1 |
+| Actually unrelated | FP = 5 | TN = 120 |
 
 ## 3. Performance Metrics
 
 | Metric | Result |
 |---|---:|
-| Accuracy | 0.9500 |
-| Precision | 0.6429 |
-| Recall | 0.9000 |
-| F1-score | 0.7500 |
+| Accuracy | 0.9559 |
+| Precision | 0.6667 |
+| Recall | 0.9091 |
+| F1-score | 0.7692 |
 
 ## Failure Analysis
 

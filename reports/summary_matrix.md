@@ -14,8 +14,9 @@
 | Copy of Proposal for AI Restaurant & Café Assistant (MVP).pdf | HIGH | 100.0 | 0.0 | 35.0 |
 | Customer Interaction Flow-2026-08-25-074813 copy.pdf | HIGH | 100.0 | 0.0 | 35.0 |
 | Customer Interaction Flow-2026-08-25-074813.pdf | HIGH | 100.0 | 0.0 | 35.0 |
+| meeting_notes_cross_modal.pdf | HIGH | 73.2 | 0.0 | 0.0 |
 | talking_cat_doc.docx | HIGH | 100.0 | 0.0 | 55.0 |
 | urban_transit_original.docx | MEDIUM | 0.0 | 0.0 | 45.0 |
-| video1.mp4 | LOW | 0.0 | 0.0 | 0.0 |
+| video1.mp4 | LOW | 7.3 | 0.0 | 0.0 |
 | video2.mp4 | LOW | 0.0 | 0.0 | 0.0 |
 | video3.mp4 | UNASSESSABLE | 0.0 | 0.0 | 0.0 |

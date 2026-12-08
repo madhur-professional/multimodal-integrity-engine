@@ -29,14 +29,14 @@
             "location": {}
         },
         {
-            "matched_file": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
+            "matched_file": "talking_cat_doc.docx",
             "similarity_score": 0.8914,
             "query_passage": "postgresql",
             "matched_passage": "database postgresql",
             "location": {}
         },
         {
-            "matched_file": "talking_cat_doc.docx",
+            "matched_file": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
             "similarity_score": 0.8914,
             "query_passage": "postgresql",
             "matched_passage": "database postgresql",
