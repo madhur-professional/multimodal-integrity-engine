@@ -12,6 +12,7 @@ def chunk_records(records, tokenizer, chunk_size=300, overlap=50):
         if not text:
             continue
 
+        # encode without special tokens so chunk offsets stay accurate
         token_ids = tokenizer.backend_tokenizer.encode(
             text,
             add_special_tokens=False
@@ -20,6 +21,7 @@ def chunk_records(records, tokenizer, chunk_size=300, overlap=50):
         if not token_ids:
             continue
 
+        # sliding window with overlap so sentences at boundary arent cut off
         step = chunk_size - overlap
 
         for start in range(0, len(token_ids), step):

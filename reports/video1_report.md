@@ -1,20 +1,16 @@
 # Integrity Report: video1.mp4
 
 - **Total Integrity Risk:** LOW
-- **Peer Similarity:** 7.3%
+- **Peer Similarity:** 0.0%
 - **External Similarity:** 0.0%
 - **AI-Generated Probability:** 0.0%
-- **Summary:** 0 peer match(es) and 1 multimodal match(es) detected (max similarity 0.73).
+- **Summary:** No significant plagiarism or AI-pattern signals detected.
 
 ## Peer Matches (0)
 None.
 
-## Multimodal Matches (1)
-### Match 1: `meeting_transcript_notes.pdf` (73.2%)
-- **Location:** query_timestamp: 00:11.12 - 00:14.12, matched_page: 1
-- **Query Passage:** > what ' s this meeting about? no idea.
-- **Matched Passage:** > team meeting dialogue notes : we never get anything done in these meetings ; they are such a waste of time. what is this meeting even ab
-
+## Multimodal Matches (0)
+None.
 
 ## External Reference Matches (0)
 None.

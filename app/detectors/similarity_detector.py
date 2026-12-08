@@ -18,6 +18,7 @@ class SimilarityDetector:
         seen = set()
 
         for i, chunk in enumerate(chunks):
+            # exclude same file so doc doesnt match itself
             hits = index.search(
                 embeddings[i],
                 top_k=len(chunks),
@@ -29,6 +30,7 @@ class SimilarityDetector:
                     break
 
                 other = hit["metadata"]
+                # avoid duplicate (A, B) and (B, A) entries
                 pair_key = (
                     tuple(sorted((chunk["source_file"], other["source_file"]))),
                     min(chunk["chunk_id"], other["chunk_id"]),

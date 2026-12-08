@@ -1,79 +1,69 @@
 {
     "documents": [
         {
-            "filename": "Admin Order Management Flow-2026-08-25-074943 copy.pdf",
-            "ground_truth": "exact_copy",
-            "group": "admin_order_management_flow-2026-08-25-074943"
-        },
-        {
             "filename": "Admin Order Management Flow-2026-08-25-074943.pdf",
             "ground_truth": "original",
-            "group": "admin_order_management_flow-2026-08-25-074943"
+            "group": "admin_order_flow"
+        },
+        {
+            "filename": "Admin Order Management Flow-2026-08-25-074943 copy.pdf",
+            "ground_truth": "exact_copy",
+            "group": "admin_order_flow"
         },
         {
             "filename": "AI Engineer Assignment.pdf",
             "ground_truth": "original",
-            "group": "ai_engineer_assignment"
+            "group": "assignment_brief"
         },
         {
             "filename": "AI_Talking_Pet_Detailed_Monthly_Cost_Scenarios.docx",
-            "ground_truth": "original",
-            "group": "ai_talking_pet_detailed_monthly_cost_scenarios"
+            "ground_truth": "paraphrase",
+            "group": "ai_talking_pet"
         },
         {
             "filename": "AI_Talking_Pet_Master_Blueprint_v2.docx",
-            "ground_truth": "original",
-            "group": "ai_talking_pet_master_blueprint_v2"
+            "ground_truth": "paraphrase",
+            "group": "ai_talking_pet"
         },
         {
             "filename": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
             "ground_truth": "original",
-            "group": "ai_talking_pet_prd_trd_workflow_cost_optimization"
+            "group": "ai_talking_pet"
+        },
+        {
+            "filename": "talking_cat_doc.docx",
+            "ground_truth": "exact_copy",
+            "group": "ai_talking_pet"
         },
         {
             "filename": "bazaarx_php_security_audit_report.docx",
-            "ground_truth": "original",
-            "group": "bazaarx_php_security_audit_report"
+            "ground_truth": "exact_copy",
+            "group": "bazaarx_security"
         },
         {
             "filename": "bazaarx_php_security_report.pdf",
             "ground_truth": "original",
-            "group": "bazaarx_php_security_report"
+            "group": "bazaarx_security"
         },
         {
-            "filename": "cold_chain_logistics_original.pdf",
+            "filename": "Copy of Proposal for AI Restaurant & Cafe\u0301 Assistant (MVP).pdf",
             "ground_truth": "original",
-            "group": "cold_chain_logistics_original"
+            "group": "restaurant_proposal"
         },
         {
             "filename": "Copy of Proposal for AI Restaurant & Cafe\u0301 Assistant (MVP) copy.pdf",
             "ground_truth": "exact_copy",
-            "group": "copy_of_proposal_for_ai_restaurant_&_cafe\u0301_assistant_(mvp)"
-        },
-        {
-            "filename": "Copy of Proposal for AI Restaurant & Cafe\u0301 Assistant (MVP).pdf",
-            "ground_truth": "exact_copy",
-            "group": "copy_of_proposal_for_ai_restaurant_&_cafe\u0301_assistant_(mvp)"
-        },
-        {
-            "filename": "Customer Interaction Flow-2026-08-25-074813 copy.pdf",
-            "ground_truth": "exact_copy",
-            "group": "customer_interaction_flow-2026-08-25-074813"
+            "group": "restaurant_proposal"
         },
         {
             "filename": "Customer Interaction Flow-2026-08-25-074813.pdf",
             "ground_truth": "original",
-            "group": "customer_interaction_flow-2026-08-25-074813"
+            "group": "customer_interaction_flow"
         },
         {
-            "filename": "meeting_transcript_notes.pdf",
-            "ground_truth": "original",
-            "group": "meeting_transcript_notes"
-        },
-        {
-            "filename": "talking_cat_doc.docx",
-            "ground_truth": "original",
-            "group": "talking_cat_doc"
+            "filename": "Customer Interaction Flow-2026-08-25-074813 copy.pdf",
+            "ground_truth": "exact_copy",
+            "group": "customer_interaction_flow"
         },
         {
             "filename": "urban_transit_original.docx",
@@ -83,18 +73,17 @@
         {
             "filename": "video1.mp4",
             "ground_truth": "original",
-            "group": "video1"
+            "group": "video_1"
         },
         {
             "filename": "video2.mp4",
             "ground_truth": "original",
-            "group": "video2"
+            "group": "video_2"
         },
         {
             "filename": "video3.mp4",
-            "ground_truth": "original",
-            "group": "video3"
+            "ground_truth": "degraded"
         }
     ],
-    "note": "Auto-generated starter manifest; adjust groups as needed."
+    "note": "Ground truth manifest for sample_submissions."
 }

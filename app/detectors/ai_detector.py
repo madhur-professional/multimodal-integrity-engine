@@ -26,10 +26,12 @@ class AILikelihoodDetector:
 
         unique_ratio = len(set(words)) / max(len(words), 1)
         avg_len = float(np.mean(sent_lens))
+        # low variation = uniform sentence lengths (common in LLM text)
         variation = float(np.std(sent_lens) / max(avg_len, 1))
         lower_text = text.lower()
         marker_hits = sum(1 for m in AI_MARKERS if m in lower_text)
 
+        # combine diversity, burstiness, sentence length, and formal markers into 0-100 score
         score = 0.0
         if unique_ratio < 0.55:
             score += 20

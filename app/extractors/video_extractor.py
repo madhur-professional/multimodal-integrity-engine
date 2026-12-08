@@ -43,6 +43,7 @@ def extract_video(file_path):
         with tempfile.TemporaryDirectory() as temp_dir:
             audio_path = Path(temp_dir) / "audio.wav"
 
+            # convert video to 16kHz mono wav for whisper
             command = [
                 "ffmpeg",
                 "-y",

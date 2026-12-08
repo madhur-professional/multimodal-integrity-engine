@@ -13,6 +13,7 @@ class ExplainabilityEngine:
 
     @staticmethod
     def _orient(match, filename):
+        # flip source/matched so current document is always query_passage
         if match.get("source_file") == filename:
             return (
                 match.get("matched_file"),
@@ -84,6 +85,7 @@ class ExplainabilityEngine:
             if q_cid is not None:
                 peer_chunk_best[q_cid] = max(peer_chunk_best.get(q_cid, 0.0), sim)
 
+            # separate video-to-text matches from doc-to-doc matches
             is_multimodal = filename.lower().endswith(".mp4") or entry["matched_file"].lower().endswith(".mp4")
             if is_multimodal:
                 multimodal_matches.append(entry)
@@ -111,6 +113,7 @@ class ExplainabilityEngine:
             [x["similarity_score"] for x in peer_matches + multimodal_matches + ext_list] or [0.0]
         )
 
+        # risk rules: high if >=50% overlap, >=0.85 chunk match, or >=70% AI signal
         if chunk_count == 0:
             risk = "UNASSESSABLE"
             summary = "No extractable text or audio found (empty/silent/corrupted file)."

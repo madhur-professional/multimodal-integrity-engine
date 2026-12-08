@@ -30,6 +30,7 @@ def save_summary_matrix(reports, internal_matches, output_dir):
     doc_ids = [r["document_id"] for r in reports]
     pair_max = defaultdict(float)
 
+    # keep highest similarity score per file pair
     for m in internal_matches:
         pair = tuple(sorted((m["source_file"], m["matched_file"])))
         pair_max[pair] = max(pair_max[pair], m["similarity"])
@@ -108,7 +109,7 @@ def run_pipeline(input_dir, output_dir, reference_dir):
     print("[STEP 3] Running peer & external similarity...")
     internal_matches = SimilarityDetector(threshold=0.70).detect_internal(chunks, embeddings)
     external_matches = (
-        ExternalDetector(engine, threshold=0.70).detect(chunks, reference_dir)
+        ExternalDetector(engine, threshold=0.55).detect(chunks, reference_dir)
         if reference_dir.exists() else []
     )
 

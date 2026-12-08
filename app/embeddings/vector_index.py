@@ -17,6 +17,7 @@ class VectorIndex:
 
         vectors = np.asarray(embeddings, dtype=np.float32)
 
+        # l2 normalize so dot product = cosine similarity
         norms = np.linalg.norm(vectors, axis=1, keepdims=True)
         vectors = vectors / np.maximum(norms, 1e-12)
 

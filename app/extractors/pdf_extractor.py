@@ -9,6 +9,7 @@ def extract_pdf(file_path):
     try:
         path = Path(file_path)
 
+        # skip empty or missing files without crashing
         if not path.exists() or path.stat().st_size == 0:
             return results
 
@@ -16,6 +17,7 @@ def extract_pdf(file_path):
             for page_number, page in enumerate(pdf, start=1):
                 text = page.get_text("text").strip()
 
+                # keep page number for citation in final report
                 if text:
                     results.append({
                         "text": text,

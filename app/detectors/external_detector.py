@@ -47,6 +47,7 @@ class ExternalDetector:
         results = []
 
         for index, query_embedding in enumerate(submission_embeddings):
+            # take best matching reference chunk for each submission chunk
             similarities = reference_embeddings @ query_embedding
             best_index = int(similarities.argmax())
             score = float(similarities[best_index])

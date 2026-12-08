@@ -12,6 +12,7 @@ SUPPORTED_EXTS = {".pdf", ".docx", ".mp4"}
 
 
 def init_manifest():
+    # build starter manifest from current files in sample_submissions
     files = [
         p for p in sorted(INPUT_DIR.iterdir())
         if p.is_file() and p.suffix.lower() in SUPPORTED_EXTS
