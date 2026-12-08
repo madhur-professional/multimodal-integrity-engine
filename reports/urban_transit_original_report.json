@@ -1,0 +1,27 @@
+{
+    "document_id": "urban_transit_original.docx",
+    "total_integrity_risk": "MEDIUM",
+    "scores": {
+        "peer_similarity_percentage": 0.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 45.0
+    },
+    "peer_matches": [],
+    "multimodal_matches": [],
+    "external_matches": [],
+    "ai_details": {
+        "score": 45.0,
+        "label": "moderate_pattern_signal",
+        "method": "heuristic_burstiness_and_markers",
+        "explanation": "Based on sentence length uniformity and formal transition markers; not proof of AI authorship.",
+        "features": {
+            "word_count": 48,
+            "unique_word_ratio": 0.979,
+            "avg_sentence_length": 23.0,
+            "sentence_variation": 0.0,
+            "ai_marker_hits": 0
+        }
+    },
+    "chunk_count": 1,
+    "explanations": "Elevated AI-pattern signal (45.0%)."
+}

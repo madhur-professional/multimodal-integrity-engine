@@ -1,0 +1,20 @@
+{
+    "document_id": "video2.mp4",
+    "total_integrity_risk": "LOW",
+    "scores": {
+        "peer_similarity_percentage": 0.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 0.0
+    },
+    "peer_matches": [],
+    "multimodal_matches": [],
+    "external_matches": [],
+    "ai_details": {
+        "score": 0.0,
+        "label": "insufficient_text",
+        "method": "heuristic",
+        "explanation": "Need at least 40 words to score."
+    },
+    "chunk_count": 3,
+    "explanations": "No significant plagiarism or AI-pattern signals detected."
+}

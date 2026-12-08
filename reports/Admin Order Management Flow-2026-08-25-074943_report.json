@@ -1,0 +1,58 @@
+{
+    "document_id": "Admin Order Management Flow-2026-08-25-074943.pdf",
+    "total_integrity_risk": "HIGH",
+    "scores": {
+        "peer_similarity_percentage": 100.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 35.0
+    },
+    "peer_matches": [
+        {
+            "matched_file": "Admin Order Management Flow-2026-08-25-074943 copy.pdf",
+            "similarity_score": 1.0,
+            "query_passage": "no yes dashboard categories no yes yes no food items no yes yes no orders yes no ai training admin opens panel login credentials valid? show login error create authenticated session admin dashboard admin action load analytics total orders daily orders most ordered items basic revenue insights customer interaction count category management view categories create category edit category delete category category data valid? show validation error save category update category category has food items? prevent delete / request item changes delete category food management view food items add food item edit food item remove food item update price upload food image update availability food data valid? show validation error save food item update food",
+            "matched_passage": "no yes dashboard categories no yes yes no food items no yes yes no orders yes no ai training admin opens panel login credentials valid? show login error create authenticated session admin dashboard admin action load analytics total orders daily orders most ordered items basic revenue insights customer interaction count category management view categories create category edit category delete category category data valid? show validation error save category update category category has food items? prevent delete / request item changes delete category food management view food items add food item edit food item remove food item update price upload food image update availability food data valid? show validation error save food item update food",
+            "location": {
+                "query_page": 1,
+                "matched_page": 1
+            }
+        },
+        {
+            "matched_file": "Copy of Proposal for AI Restaurant & Café Assistant (MVP) copy.pdf",
+            "similarity_score": 0.7093,
+            "query_passage": "no yes dashboard categories no yes yes no food items no yes yes no orders yes no ai training admin opens panel login credentials valid? show login error create authenticated session admin dashboard admin action load analytics total orders daily orders most ordered items basic revenue insights customer interaction count category management view categories create category edit category delete category category data valid? show validation error save category update category category has food items? prevent delete / request item changes delete category food management view food items add food item edit food item remove food item update price upload food image update availability food data valid? show validation error save food item update food",
+            "matched_passage": "● delete categories examples : ● burgers ● pizza ● coffee ● desserts ● beverages food item management admin can : ● add food items ● edit food items ● remove food items ● update prices ● upload food images ● add descriptions fields : ● item name ● price ● category ● description ● availability status order management admin can : ● view all orders ● track order history ● search orders ● filter orders by date order details : ● order number ● ordered items ● quantity ● date & time ● order status",
+            "location": {
+                "query_page": 1,
+                "matched_page": 3
+            }
+        },
+        {
+            "matched_file": "Copy of Proposal for AI Restaurant & Café Assistant (MVP).pdf",
+            "similarity_score": 0.7093,
+            "query_passage": "no yes dashboard categories no yes yes no food items no yes yes no orders yes no ai training admin opens panel login credentials valid? show login error create authenticated session admin dashboard admin action load analytics total orders daily orders most ordered items basic revenue insights customer interaction count category management view categories create category edit category delete category category data valid? show validation error save category update category category has food items? prevent delete / request item changes delete category food management view food items add food item edit food item remove food item update price upload food image update availability food data valid? show validation error save food item update food",
+            "matched_passage": "● delete categories examples : ● burgers ● pizza ● coffee ● desserts ● beverages food item management admin can : ● add food items ● edit food items ● remove food items ● update prices ● upload food images ● add descriptions fields : ● item name ● price ● category ● description ● availability status order management admin can : ● view all orders ● track order history ● search orders ● filter orders by date order details : ● order number ● ordered items ● quantity ● date & time ● order status",
+            "location": {
+                "query_page": 1,
+                "matched_page": 3
+            }
+        }
+    ],
+    "multimodal_matches": [],
+    "external_matches": [],
+    "ai_details": {
+        "score": 35.0,
+        "label": "moderate_pattern_signal",
+        "method": "heuristic_burstiness_and_markers",
+        "explanation": "Based on sentence length uniformity and formal transition markers; not proof of AI authorship.",
+        "features": {
+            "word_count": 185,
+            "unique_word_ratio": 0.438,
+            "avg_sentence_length": 31.0,
+            "sentence_variation": 0.34,
+            "ai_marker_hits": 0
+        }
+    },
+    "chunk_count": 1,
+    "explanations": "3 peer match(es) and 0 multimodal match(es) detected (max similarity 1.00)."
+}

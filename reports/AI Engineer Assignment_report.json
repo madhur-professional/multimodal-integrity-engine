@@ -1,0 +1,27 @@
+{
+    "document_id": "AI Engineer Assignment.pdf",
+    "total_integrity_risk": "LOW",
+    "scores": {
+        "peer_similarity_percentage": 0.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 40.0
+    },
+    "peer_matches": [],
+    "multimodal_matches": [],
+    "external_matches": [],
+    "ai_details": {
+        "score": 40.0,
+        "label": "moderate_pattern_signal",
+        "method": "heuristic_burstiness_and_markers",
+        "explanation": "Based on sentence length uniformity and formal transition markers; not proof of AI authorship.",
+        "features": {
+            "word_count": 2274,
+            "unique_word_ratio": 0.381,
+            "avg_sentence_length": 11.49,
+            "sentence_variation": 0.803,
+            "ai_marker_hits": 2
+        }
+    },
+    "chunk_count": 10,
+    "explanations": "No significant plagiarism or AI-pattern signals detected."
+}

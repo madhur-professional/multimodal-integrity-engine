@@ -1,0 +1,20 @@
+{
+    "document_id": "video3.mp4",
+    "total_integrity_risk": "UNASSESSABLE",
+    "scores": {
+        "peer_similarity_percentage": 0.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 0.0
+    },
+    "peer_matches": [],
+    "multimodal_matches": [],
+    "external_matches": [],
+    "ai_details": {
+        "score": 0.0,
+        "label": "insufficient_text",
+        "method": "heuristic",
+        "explanation": "Need at least 40 words to score."
+    },
+    "chunk_count": 0,
+    "explanations": "No extractable text or audio found (empty/silent/corrupted file)."
+}

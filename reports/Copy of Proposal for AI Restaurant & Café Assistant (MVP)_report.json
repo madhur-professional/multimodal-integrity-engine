@@ -1,0 +1,128 @@
+{
+    "document_id": "Copy of Proposal for AI Restaurant & Café Assistant (MVP).pdf",
+    "total_integrity_risk": "HIGH",
+    "scores": {
+        "peer_similarity_percentage": 100.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 35.0
+    },
+    "peer_matches": [
+        {
+            "matched_file": "Copy of Proposal for AI Restaurant & Café Assistant (MVP) copy.pdf",
+            "similarity_score": 1.0,
+            "query_passage": "proposal for ai restaurant & cafe assistant ( mvp ) project overview the objective of this project is to develop an ai - powered restaurant & cafe assistant that can interact with customers, recommend menu items, take orders through voice conversations, and send confirmed orders directly to the restaurant dashboard. the solution will be deployed on a kiosk, tablet, or smart display placed at the restaurant entrance, table, or ordering counter. scope of work 1. ai customer interaction module customer greeting ● detect customer presence. ● welcome customers automatically. ● initiate conversation. example : \" hello, welcome to our cafe. \" \" what would you like to order today? \"",
+            "matched_passage": "proposal for ai restaurant & cafe assistant ( mvp ) project overview the objective of this project is to develop an ai - powered restaurant & cafe assistant that can interact with customers, recommend menu items, take orders through voice conversations, and send confirmed orders directly to the restaurant dashboard. the solution will be deployed on a kiosk, tablet, or smart display placed at the restaurant entrance, table, or ordering counter. scope of work 1. ai customer interaction module customer greeting ● detect customer presence. ● welcome customers automatically. ● initiate conversation. example : \" hello, welcome to our cafe. \" \" what would you like to order today? \"",
+            "location": {
+                "query_page": 1,
+                "matched_page": 1
+            }
+        },
+        {
+            "matched_file": "Copy of Proposal for AI Restaurant & Café Assistant (MVP) copy.pdf",
+            "similarity_score": 1.0,
+            "query_passage": "● beverage pairings voice - based ordering customers can place orders through voice. example : ● \" i want one veg burger and two cold coffees. \" ● \" add french fries. \" the ai will understand and process the order. order confirmation before submission, ai will repeat the order. example : \" you have ordered : 1 veg burger 2 cold coffees 1 french fries would you like to confirm this order? \" upon confirmation, the order will be recorded in the admin panel. speech - to - text & text - to - speech ● voice recognition ● natural language understanding ● human - like voice responses 2. admin",
+            "matched_passage": "● beverage pairings voice - based ordering customers can place orders through voice. example : ● \" i want one veg burger and two cold coffees. \" ● \" add french fries. \" the ai will understand and process the order. order confirmation before submission, ai will repeat the order. example : \" you have ordered : 1 veg burger 2 cold coffees 1 french fries would you like to confirm this order? \" upon confirmation, the order will be recorded in the admin panel. speech - to - text & text - to - speech ● voice recognition ● natural language understanding ● human - like voice responses 2. admin",
+            "location": {
+                "query_page": 2,
+                "matched_page": 2
+            }
+        },
+        {
+            "matched_file": "Copy of Proposal for AI Restaurant & Café Assistant (MVP) copy.pdf",
+            "similarity_score": 1.0,
+            "query_passage": "● delete categories examples : ● burgers ● pizza ● coffee ● desserts ● beverages food item management admin can : ● add food items ● edit food items ● remove food items ● update prices ● upload food images ● add descriptions fields : ● item name ● price ● category ● description ● availability status order management admin can : ● view all orders ● track order history ● search orders ● filter orders by date order details : ● order number ● ordered items ● quantity ● date & time ● order status",
+            "matched_passage": "● delete categories examples : ● burgers ● pizza ● coffee ● desserts ● beverages food item management admin can : ● add food items ● edit food items ● remove food items ● update prices ● upload food images ● add descriptions fields : ● item name ● price ● category ● description ● availability status order management admin can : ● view all orders ● track order history ● search orders ● filter orders by date order details : ● order number ● ordered items ● quantity ● date & time ● order status",
+            "location": {
+                "query_page": 3,
+                "matched_page": 3
+            }
+        },
+        {
+            "matched_file": "Copy of Proposal for AI Restaurant & Café Assistant (MVP) copy.pdf",
+            "similarity_score": 1.0,
+            "query_passage": "ai training module admin can train ai by : ● adding restaurant information ● uploading faqs ● defining menu - related responses ● configuring recommendations ● updating promotional offers examples : ● today ' s special ● combo offers ● seasonal menu ● restaurant policies dashboard ● total orders ● daily orders ● most ordered items ● revenue insights ( basic ) ● customer interaction count technical features ai engine ● conversational ai ● menu understanding ● order processing voice ai ● speech - to - text ● text - to - speech cloud admin panel ● secure login ● food management ● order management ● ai training",
+            "matched_passage": "ai training module admin can train ai by : ● adding restaurant information ● uploading faqs ● defining menu - related responses ● configuring recommendations ● updating promotional offers examples : ● today ' s special ● combo offers ● seasonal menu ● restaurant policies dashboard ● total orders ● daily orders ● most ordered items ● revenue insights ( basic ) ● customer interaction count technical features ai engine ● conversational ai ● menu understanding ● order processing voice ai ● speech - to - text ● text - to - speech cloud admin panel ● secure login ● food management ● order management ● ai training",
+            "location": {
+                "query_page": 4,
+                "matched_page": 4
+            }
+        },
+        {
+            "matched_file": "Copy of Proposal for AI Restaurant & Café Assistant (MVP) copy.pdf",
+            "similarity_score": 1.0,
+            "query_passage": "database ● menu storage ● order storage ● customer interaction logs deliverables customer side ● ai ordering interface ● voice interaction system ● order confirmation module admin side ● dashboard ● category management ● food management ● order management ● ai training module documentation ● user guide ● admin guide exclusions ● payment gateway integration ● pos integration ● kitchen display system ( kds ) ● inventory management ● mobile app ● loyalty program ● crm integration ● multi - branch management ● advanced analytics recommended hardware",
+            "matched_passage": "database ● menu storage ● order storage ● customer interaction logs deliverables customer side ● ai ordering interface ● voice interaction system ● order confirmation module admin side ● dashboard ● category management ● food management ● order management ● ai training module documentation ● user guide ● admin guide exclusions ● payment gateway integration ● pos integration ● kitchen display system ( kds ) ● inventory management ● mobile app ● loyalty program ● crm integration ● multi - branch management ● advanced analytics recommended hardware",
+            "location": {
+                "query_page": 5,
+                "matched_page": 5
+            }
+        },
+        {
+            "matched_file": "Copy of Proposal for AI Restaurant & Café Assistant (MVP) copy.pdf",
+            "similarity_score": 1.0,
+            "query_passage": "● 22 \" touch screen kiosk ● tablet display ( optional ) ● hd camera ● microphone ● speaker ● mini pc / android device future enhancements ( phase 2 ) ● payment gateway integration ● upi payments ● pos integration ● kitchen display integration ● whatsapp order confirmation ● customer face recognition ● loyalty program ● multi - language support ● qr - based table ordering ● mobile ordering app ● inventory management ● ai sales analytics",
+            "matched_passage": "● 22 \" touch screen kiosk ● tablet display ( optional ) ● hd camera ● microphone ● speaker ● mini pc / android device future enhancements ( phase 2 ) ● payment gateway integration ● upi payments ● pos integration ● kitchen display integration ● whatsapp order confirmation ● customer face recognition ● loyalty program ● multi - language support ● qr - based table ordering ● mobile ordering app ● inventory management ● ai sales analytics",
+            "location": {
+                "query_page": 6,
+                "matched_page": 6
+            }
+        },
+        {
+            "matched_file": "Copy of Proposal for AI Restaurant & Café Assistant (MVP) copy.pdf",
+            "similarity_score": 0.8266,
+            "query_passage": "● 22 \" touch screen kiosk ● tablet display ( optional ) ● hd camera ● microphone ● speaker ● mini pc / android device future enhancements ( phase 2 ) ● payment gateway integration ● upi payments ● pos integration ● kitchen display integration ● whatsapp order confirmation ● customer face recognition ● loyalty program ● multi - language support ● qr - based table ordering ● mobile ordering app ● inventory management ● ai sales analytics",
+            "matched_passage": "database ● menu storage ● order storage ● customer interaction logs deliverables customer side ● ai ordering interface ● voice interaction system ● order confirmation module admin side ● dashboard ● category management ● food management ● order management ● ai training module documentation ● user guide ● admin guide exclusions ● payment gateway integration ● pos integration ● kitchen display system ( kds ) ● inventory management ● mobile app ● loyalty program ● crm integration ● multi - branch management ● advanced analytics recommended hardware",
+            "location": {
+                "query_page": 6,
+                "matched_page": 5
+            }
+        },
+        {
+            "matched_file": "Copy of Proposal for AI Restaurant & Café Assistant (MVP) copy.pdf",
+            "similarity_score": 0.8266,
+            "query_passage": "database ● menu storage ● order storage ● customer interaction logs deliverables customer side ● ai ordering interface ● voice interaction system ● order confirmation module admin side ● dashboard ● category management ● food management ● order management ● ai training module documentation ● user guide ● admin guide exclusions ● payment gateway integration ● pos integration ● kitchen display system ( kds ) ● inventory management ● mobile app ● loyalty program ● crm integration ● multi - branch management ● advanced analytics recommended hardware",
+            "matched_passage": "● 22 \" touch screen kiosk ● tablet display ( optional ) ● hd camera ● microphone ● speaker ● mini pc / android device future enhancements ( phase 2 ) ● payment gateway integration ● upi payments ● pos integration ● kitchen display integration ● whatsapp order confirmation ● customer face recognition ● loyalty program ● multi - language support ● qr - based table ordering ● mobile ordering app ● inventory management ● ai sales analytics",
+            "location": {
+                "query_page": 5,
+                "matched_page": 6
+            }
+        },
+        {
+            "matched_file": "Admin Order Management Flow-2026-08-25-074943 copy.pdf",
+            "similarity_score": 0.7093,
+            "query_passage": "● delete categories examples : ● burgers ● pizza ● coffee ● desserts ● beverages food item management admin can : ● add food items ● edit food items ● remove food items ● update prices ● upload food images ● add descriptions fields : ● item name ● price ● category ● description ● availability status order management admin can : ● view all orders ● track order history ● search orders ● filter orders by date order details : ● order number ● ordered items ● quantity ● date & time ● order status",
+            "matched_passage": "no yes dashboard categories no yes yes no food items no yes yes no orders yes no ai training admin opens panel login credentials valid? show login error create authenticated session admin dashboard admin action load analytics total orders daily orders most ordered items basic revenue insights customer interaction count category management view categories create category edit category delete category category data valid? show validation error save category update category category has food items? prevent delete / request item changes delete category food management view food items add food item edit food item remove food item update price upload food image update availability food data valid? show validation error save food item update food",
+            "location": {
+                "query_page": 3,
+                "matched_page": 1
+            }
+        },
+        {
+            "matched_file": "Admin Order Management Flow-2026-08-25-074943.pdf",
+            "similarity_score": 0.7093,
+            "query_passage": "● delete categories examples : ● burgers ● pizza ● coffee ● desserts ● beverages food item management admin can : ● add food items ● edit food items ● remove food items ● update prices ● upload food images ● add descriptions fields : ● item name ● price ● category ● description ● availability status order management admin can : ● view all orders ● track order history ● search orders ● filter orders by date order details : ● order number ● ordered items ● quantity ● date & time ● order status",
+            "matched_passage": "no yes dashboard categories no yes yes no food items no yes yes no orders yes no ai training admin opens panel login credentials valid? show login error create authenticated session admin dashboard admin action load analytics total orders daily orders most ordered items basic revenue insights customer interaction count category management view categories create category edit category delete category category data valid? show validation error save category update category category has food items? prevent delete / request item changes delete category food management view food items add food item edit food item remove food item update price upload food image update availability food data valid? show validation error save food item update food",
+            "location": {
+                "query_page": 3,
+                "matched_page": 1
+            }
+        }
+    ],
+    "multimodal_matches": [],
+    "external_matches": [],
+    "ai_details": {
+        "score": 35.0,
+        "label": "moderate_pattern_signal",
+        "method": "heuristic_burstiness_and_markers",
+        "explanation": "Based on sentence length uniformity and formal transition markers; not proof of AI authorship.",
+        "features": {
+            "word_count": 481,
+            "unique_word_ratio": 0.52,
+            "avg_sentence_length": 25.3,
+            "sentence_variation": 2.735,
+            "ai_marker_hits": 1
+        }
+    },
+    "chunk_count": 6,
+    "explanations": "10 peer match(es) and 0 multimodal match(es) detected (max similarity 1.00)."
+}

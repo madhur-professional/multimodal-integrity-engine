@@ -1,0 +1,71 @@
+{
+    "document_id": "bazaarx_php_security_audit_report.docx",
+    "total_integrity_risk": "HIGH",
+    "scores": {
+        "peer_similarity_percentage": 4.9,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 20.0
+    },
+    "peer_matches": [
+        {
+            "matched_file": "bazaarx_php_security_report.pdf",
+            "similarity_score": 0.9414,
+            "query_passage": "a comprehensive source - code security audit of the bazaarx php / laravel application revealed multiple critical and high - severity vulnerabilities that expose the platform to full database destruction, universal account takeover ( including admin accounts ), free order / payment bypass, unauthorized wallet / razorpayx payouts, sql injection, and arbitrary file upload.",
+            "matched_passage": "bazaarx php website ( bazaarx. co / core ) — security audit report executive summary a comprehensive source - code security audit of the bazaarx php / laravel application revealed multiple critical and high - severity vulnerabilities that expose the platform to full database destruction, universal account takeover ( including admin accounts ), free order / payment bypass, unauthorized wallet / razorpayx payouts, sql injection, and arbitrary file upload. severity count key risks identified critical 6 unauthenticated db : wipe route, password reset without otp check, sociallogin without oauth verification, disabled auth : api middleware group",
+            "location": {
+                "matched_page": 1
+            }
+        },
+        {
+            "matched_file": "AI_Talking_Pet_Master_Blueprint_v2.docx",
+            "similarity_score": 0.895,
+            "query_passage": "executive summary",
+            "matched_passage": "1. executive summary",
+            "location": {}
+        },
+        {
+            "matched_file": "bazaarx_php_security_report.pdf",
+            "similarity_score": 0.8731,
+            "query_passage": "$ properties - > orderbyraw ( \" json _ unquote ( json _ extract ( payload, ' $. \\ \" { $ request - > get ( ' asc ' ) } \\ \" ' ) ) asc \" ) ;",
+            "matched_passage": "$ properties - > orderbyraw ( \" json _ unquote ( json _ extract ( payload, ' $. \\ \" { $ request - > get ( ' asc ' ) } \\ \" ' ) ) asc \" ) ; ● impact : user - controlled asc / desc query parameters are interpolated directly into raw sql, allowing sql injection. ● remediation : whitelist allowed json field names ( e. g., in _ array ( $ field, [ ' ask _ in _ cr ', ' area _ in _ sqft ', ' rate _ in _ sqft",
+            "location": {
+                "matched_page": 3
+            }
+        },
+        {
+            "matched_file": "bazaarx_php_security_report.pdf",
+            "similarity_score": 0.8373,
+            "query_passage": "bazaarx php website ( bazaarx. co / core ) — security audit report",
+            "matched_passage": "bazaarx php website ( bazaarx. co / core ) — security audit report executive summary a comprehensive source - code security audit of the bazaarx php / laravel application revealed multiple critical and high - severity vulnerabilities that expose the platform to full database destruction, universal account takeover ( including admin accounts ), free order / payment bypass, unauthorized wallet / razorpayx payouts, sql injection, and arbitrary file upload. severity count key risks identified critical 6 unauthenticated db : wipe route, password reset without otp check, sociallogin without oauth verification, disabled auth : api middleware group",
+            "location": {
+                "matched_page": 1
+            }
+        },
+        {
+            "matched_file": "bazaarx_php_security_report.pdf",
+            "similarity_score": 0.7131,
+            "query_passage": "remediation : whitelist allowed json field names ( e. g., in _ array ( $ field, [ ' ask _ in _ cr ', ' area _ in _ sqft ', ' rate _ in _ sqft ' ], true ) ) before passing to orderbyraw.",
+            "matched_passage": "$ properties - > orderbyraw ( \" json _ unquote ( json _ extract ( payload, ' $. \\ \" { $ request - > get ( ' asc ' ) } \\ \" ' ) ) asc \" ) ; ● impact : user - controlled asc / desc query parameters are interpolated directly into raw sql, allowing sql injection. ● remediation : whitelist allowed json field names ( e. g., in _ array ( $ field, [ ' ask _ in _ cr ', ' area _ in _ sqft ', ' rate _ in _ sqft",
+            "location": {
+                "matched_page": 3
+            }
+        }
+    ],
+    "multimodal_matches": [],
+    "external_matches": [],
+    "ai_details": {
+        "score": 20.0,
+        "label": "low_pattern_signal",
+        "method": "heuristic_burstiness_and_markers",
+        "explanation": "Based on sentence length uniformity and formal transition markers; not proof of AI authorship.",
+        "features": {
+            "word_count": 1083,
+            "unique_word_ratio": 0.428,
+            "avg_sentence_length": 9.45,
+            "sentence_variation": 1.044,
+            "ai_marker_hits": 1
+        }
+    },
+    "chunk_count": 87,
+    "explanations": "5 peer match(es) and 0 multimodal match(es) detected (max similarity 0.94)."
+}

@@ -1,0 +1,100 @@
+{
+    "documents": [
+        {
+            "filename": "Admin Order Management Flow-2026-08-25-074943 copy.pdf",
+            "ground_truth": "exact_copy",
+            "group": "admin_order_management_flow-2026-08-25-074943"
+        },
+        {
+            "filename": "Admin Order Management Flow-2026-08-25-074943.pdf",
+            "ground_truth": "original",
+            "group": "admin_order_management_flow-2026-08-25-074943"
+        },
+        {
+            "filename": "AI Engineer Assignment.pdf",
+            "ground_truth": "original",
+            "group": "ai_engineer_assignment"
+        },
+        {
+            "filename": "AI_Talking_Pet_Detailed_Monthly_Cost_Scenarios.docx",
+            "ground_truth": "original",
+            "group": "ai_talking_pet_detailed_monthly_cost_scenarios"
+        },
+        {
+            "filename": "AI_Talking_Pet_Master_Blueprint_v2.docx",
+            "ground_truth": "original",
+            "group": "ai_talking_pet_master_blueprint_v2"
+        },
+        {
+            "filename": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
+            "ground_truth": "original",
+            "group": "ai_talking_pet_prd_trd_workflow_cost_optimization"
+        },
+        {
+            "filename": "bazaarx_php_security_audit_report.docx",
+            "ground_truth": "original",
+            "group": "bazaarx_php_security_audit_report"
+        },
+        {
+            "filename": "bazaarx_php_security_report.pdf",
+            "ground_truth": "original",
+            "group": "bazaarx_php_security_report"
+        },
+        {
+            "filename": "cold_chain_logistics_original.pdf",
+            "ground_truth": "original",
+            "group": "cold_chain_logistics_original"
+        },
+        {
+            "filename": "Copy of Proposal for AI Restaurant & Cafe\u0301 Assistant (MVP) copy.pdf",
+            "ground_truth": "exact_copy",
+            "group": "copy_of_proposal_for_ai_restaurant_&_cafe\u0301_assistant_(mvp)"
+        },
+        {
+            "filename": "Copy of Proposal for AI Restaurant & Cafe\u0301 Assistant (MVP).pdf",
+            "ground_truth": "exact_copy",
+            "group": "copy_of_proposal_for_ai_restaurant_&_cafe\u0301_assistant_(mvp)"
+        },
+        {
+            "filename": "Customer Interaction Flow-2026-08-25-074813 copy.pdf",
+            "ground_truth": "exact_copy",
+            "group": "customer_interaction_flow-2026-08-25-074813"
+        },
+        {
+            "filename": "Customer Interaction Flow-2026-08-25-074813.pdf",
+            "ground_truth": "original",
+            "group": "customer_interaction_flow-2026-08-25-074813"
+        },
+        {
+            "filename": "meeting_transcript_notes.pdf",
+            "ground_truth": "original",
+            "group": "meeting_transcript_notes"
+        },
+        {
+            "filename": "talking_cat_doc.docx",
+            "ground_truth": "original",
+            "group": "talking_cat_doc"
+        },
+        {
+            "filename": "urban_transit_original.docx",
+            "ground_truth": "original",
+            "group": "urban_transit_original"
+        },
+        {
+            "filename": "video1.mp4",
+            "ground_truth": "original",
+            "group": "video1"
+        },
+        {
+            "filename": "video2.mp4",
+            "ground_truth": "original",
+            "group": "video2"
+        },
+        {
+            "filename": "video3.mp4",
+            "ground_truth": "original",
+            "group": "video3"
+        }
+    ],
+    "note": "Auto-generated starter manifest; adjust groups as needed."
+}

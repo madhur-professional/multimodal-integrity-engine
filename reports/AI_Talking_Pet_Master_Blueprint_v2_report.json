@@ -1,0 +1,161 @@
+{
+    "document_id": "AI_Talking_Pet_Master_Blueprint_v2.docx",
+    "total_integrity_risk": "HIGH",
+    "scores": {
+        "peer_similarity_percentage": 11.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 50.0
+    },
+    "peer_matches": [
+        {
+            "matched_file": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
+            "similarity_score": 0.9838,
+            "query_passage": "nestjs backend",
+            "matched_passage": "backend nestjs",
+            "location": {}
+        },
+        {
+            "matched_file": "talking_cat_doc.docx",
+            "similarity_score": 0.9838,
+            "query_passage": "nestjs backend",
+            "matched_passage": "backend nestjs",
+            "location": {}
+        },
+        {
+            "matched_file": "bazaarx_php_security_audit_report.docx",
+            "similarity_score": 0.895,
+            "query_passage": "1. executive summary",
+            "matched_passage": "executive summary",
+            "location": {}
+        },
+        {
+            "matched_file": "talking_cat_doc.docx",
+            "similarity_score": 0.8914,
+            "query_passage": "postgresql",
+            "matched_passage": "database postgresql",
+            "location": {}
+        },
+        {
+            "matched_file": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
+            "similarity_score": 0.8914,
+            "query_passage": "postgresql",
+            "matched_passage": "database postgresql",
+            "location": {}
+        },
+        {
+            "matched_file": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
+            "similarity_score": 0.8781,
+            "query_passage": "18. monthly cost scenarios",
+            "matched_passage": "5. monthly cost scenarios ( estimated )",
+            "location": {}
+        },
+        {
+            "matched_file": "talking_cat_doc.docx",
+            "similarity_score": 0.8781,
+            "query_passage": "18. monthly cost scenarios",
+            "matched_passage": "5. monthly cost scenarios ( estimated )",
+            "location": {}
+        },
+        {
+            "matched_file": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
+            "similarity_score": 0.8602,
+            "query_passage": "4. core features",
+            "matched_passage": "core features",
+            "location": {}
+        },
+        {
+            "matched_file": "talking_cat_doc.docx",
+            "similarity_score": 0.8602,
+            "query_passage": "4. core features",
+            "matched_passage": "core features",
+            "location": {}
+        },
+        {
+            "matched_file": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
+            "similarity_score": 0.832,
+            "query_passage": "15. cost optimization",
+            "matched_passage": "4. cost optimization strategy",
+            "location": {}
+        },
+        {
+            "matched_file": "talking_cat_doc.docx",
+            "similarity_score": 0.832,
+            "query_passage": "15. cost optimization",
+            "matched_passage": "4. cost optimization strategy",
+            "location": {}
+        },
+        {
+            "matched_file": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
+            "similarity_score": 0.7851,
+            "query_passage": "1. voice activity detection 2. audio compression 3. stt 4. intent detection 5. cache lookup 6. local response or rag or ai 7. audio cache lookup 8. tts 9. lip sync 10. save conversation & analytics",
+            "matched_passage": "child speaks → voice activity detection → audio compression → speech - to - text → intent router local response ( greetings, touch events ) cached response rag search gpt - 5 mini ( or groq for selected simple requests ) → audio cache lookup → google cloud tts ( if cache miss ) → unity lip sync + animation → cache generated audio for reuse",
+            "location": {}
+        },
+        {
+            "matched_file": "talking_cat_doc.docx",
+            "similarity_score": 0.7851,
+            "query_passage": "1. voice activity detection 2. audio compression 3. stt 4. intent detection 5. cache lookup 6. local response or rag or ai 7. audio cache lookup 8. tts 9. lip sync 10. save conversation & analytics",
+            "matched_passage": "child speaks → voice activity detection → audio compression → speech - to - text → intent router local response ( greetings, touch events ) cached response rag search gpt - 5 mini ( or groq for selected simple requests ) → audio cache lookup → google cloud tts ( if cache miss ) → unity lip sync + animation → cache generated audio for reuse",
+            "location": {}
+        },
+        {
+            "matched_file": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
+            "similarity_score": 0.7433,
+            "query_passage": "ai talking pet platform - complete product & technical blueprint",
+            "matched_passage": "ai talking pet for children - prd, trd & system design",
+            "location": {}
+        },
+        {
+            "matched_file": "talking_cat_doc.docx",
+            "similarity_score": 0.7433,
+            "query_passage": "ai talking pet platform - complete product & technical blueprint",
+            "matched_passage": "ai talking pet for children - prd, trd & system design",
+            "location": {}
+        },
+        {
+            "matched_file": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
+            "similarity_score": 0.7282,
+            "query_passage": "8. detailed workflow",
+            "matched_passage": "3. system workflow",
+            "location": {}
+        },
+        {
+            "matched_file": "talking_cat_doc.docx",
+            "similarity_score": 0.7282,
+            "query_passage": "8. detailed workflow",
+            "matched_passage": "3. system workflow",
+            "location": {}
+        },
+        {
+            "matched_file": "AI_Talking_Pet_PRD_TRD_Workflow_Cost_Optimization.docx",
+            "similarity_score": 0.7265,
+            "query_passage": "ai talking pet platform - complete product & technical blueprint",
+            "matched_passage": "version : 1. 0 purpose : build an ai - powered talking pet ( cat ) that converses with children using voice, educational content, and ai while optimizing infrastructure cost.",
+            "location": {}
+        },
+        {
+            "matched_file": "talking_cat_doc.docx",
+            "similarity_score": 0.7265,
+            "query_passage": "ai talking pet platform - complete product & technical blueprint",
+            "matched_passage": "version : 1. 0 purpose : build an ai - powered talking pet ( cat ) that converses with children using voice, educational content, and ai while optimizing infrastructure cost.",
+            "location": {}
+        }
+    ],
+    "multimodal_matches": [],
+    "external_matches": [],
+    "ai_details": {
+        "score": 50.0,
+        "label": "moderate_pattern_signal",
+        "method": "heuristic_burstiness_and_markers",
+        "explanation": "Based on sentence length uniformity and formal transition markers; not proof of AI authorship.",
+        "features": {
+            "word_count": 609,
+            "unique_word_ratio": 0.547,
+            "avg_sentence_length": 12.16,
+            "sentence_variation": 1.102,
+            "ai_marker_hits": 3
+        }
+    },
+    "chunk_count": 69,
+    "explanations": "19 peer match(es) and 0 multimodal match(es) detected (max similarity 0.98). Elevated AI-pattern signal (50.0%)."
+}

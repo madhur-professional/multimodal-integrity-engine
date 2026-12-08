@@ -1,0 +1,5 @@
+
+Artificial intelligence is transforming modern industries by enabling
+machines to process information, identify patterns, and support
+complex decision-making. Machine learning systems learn from historical
+data and use statistical techniques to make predictions.

@@ -1,0 +1,38 @@
+{
+    "document_id": "Customer Interaction Flow-2026-08-25-074813 copy.pdf",
+    "total_integrity_risk": "HIGH",
+    "scores": {
+        "peer_similarity_percentage": 100.0,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 35.0
+    },
+    "peer_matches": [
+        {
+            "matched_file": "Customer Interaction Flow-2026-08-25-074813.pdf",
+            "similarity_score": 1.0,
+            "query_passage": "no yes no yes no yes menu question food question recommendation add item modify order remove item finish order no yes no yes no yes yes no yes no yes no yes no no yes no yes no yes customer approaches kiosk customer detected? create customer session load restaurant configuration load current menu load ai knowledge / faqs / promotions ai greets customer customer speaks speech - to - text stt successful? ask customer to repeat ai understands intent intent recognized? ask clarifying question customer intent query current menu query menu / faq knowledge generate recommendation process item modify cart remove cart item cart has items? generate ai response text - to - speech ai speaks",
+            "matched_passage": "no yes no yes no yes menu question food question recommendation add item modify order remove item finish order no yes no yes no yes yes no yes no yes no yes no no yes no yes no yes customer approaches kiosk customer detected? create customer session load restaurant configuration load current menu load ai knowledge / faqs / promotions ai greets customer customer speaks speech - to - text stt successful? ask customer to repeat ai understands intent intent recognized? ask clarifying question customer intent query current menu query menu / faq knowledge generate recommendation process item modify cart remove cart item cart has items? generate ai response text - to - speech ai speaks",
+            "location": {
+                "query_page": 1,
+                "matched_page": 1
+            }
+        }
+    ],
+    "multimodal_matches": [],
+    "external_matches": [],
+    "ai_details": {
+        "score": 35.0,
+        "label": "moderate_pattern_signal",
+        "method": "heuristic_burstiness_and_markers",
+        "explanation": "Based on sentence length uniformity and formal transition markers; not proof of AI authorship.",
+        "features": {
+            "word_count": 217,
+            "unique_word_ratio": 0.41,
+            "avg_sentence_length": 15.5,
+            "sentence_variation": 0.737,
+            "ai_marker_hits": 0
+        }
+    },
+    "chunk_count": 1,
+    "explanations": "1 peer match(es) and 0 multimodal match(es) detected (max similarity 1.00)."
+}

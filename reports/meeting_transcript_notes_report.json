@@ -1,0 +1,31 @@
+{
+    "document_id": "meeting_transcript_notes.pdf",
+    "total_integrity_risk": "HIGH",
+    "scores": {
+        "peer_similarity_percentage": 73.2,
+        "external_similarity_percentage": 0.0,
+        "ai_generated_probability": 0.0
+    },
+    "peer_matches": [],
+    "multimodal_matches": [
+        {
+            "matched_file": "video1.mp4",
+            "similarity_score": 0.732,
+            "query_passage": "team meeting dialogue notes : we never get anything done in these meetings ; they are such a waste of time. what is this meeting even ab",
+            "matched_passage": "what ' s this meeting about? no idea.",
+            "location": {
+                "query_page": 1,
+                "matched_timestamp": "00:11.12 - 00:14.12"
+            }
+        }
+    ],
+    "external_matches": [],
+    "ai_details": {
+        "score": 0.0,
+        "label": "insufficient_text",
+        "method": "heuristic",
+        "explanation": "Need at least 40 words to score."
+    },
+    "chunk_count": 1,
+    "explanations": "0 peer match(es) and 1 multimodal match(es) detected (max similarity 0.73)."
+}
